@@ -1,0 +1,25 @@
+# Ignore dataset folders
+dataset/
+data/
+*.csv
+
+# Ignore model weights, checkpoints, outputs
+outputs/
+*.pth
+*.pt
+
+# Ignore temporary or cache files
+__pycache__/
+*.log
+*.tmp
+*.DS_Store
+
+# Ignore venv and IDE files
+venv/
+.env/
+.idea/
+.vscode/
+
+# Jupyter / macOS / Windows junk
+.ipynb_checkpoints/
+Thumbs.db
